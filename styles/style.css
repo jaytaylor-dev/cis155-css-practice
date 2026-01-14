@@ -1,0 +1,57 @@
+body {
+    background-color: __________;
+    font-family: __________;
+    margin: __________;
+}
+
+.container {
+    background-color: __________;
+    padding: __________;
+    margin: __________;
+    max-width: __________;
+}
+
+h1 {
+    color: __________;
+    text-align: __________;
+}
+
+h2 {
+    color: __________;
+    border-bottom: __________;
+    padding-bottom: __________;
+}
+
+p {
+    font-size: __________;
+    line-height: __________;
+}
+
+.image-box {
+    text-align: __________;
+    margin: __________;
+}
+
+img {
+    width: __________;
+    border-radius: __________;
+    border: __________;
+}
+
+ul {
+    list-style-type: __________;
+    padding-left: __________;
+}
+
+li {
+    margin-bottom: __________;
+}
+
+a {
+    color: __________;
+    text-decoration: __________;
+}
+
+a:hover {
+    text-decoration: __________;
+}
